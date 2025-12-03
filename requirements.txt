@@ -1,0 +1,6 @@
+sqlalchemy
+fastapi
+uvicorn
+pydantic
+alembic
+aiosqlite
